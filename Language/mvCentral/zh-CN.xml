@@ -1,0 +1,136 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<!-- mvCentral translation file -->
+<!-- Chinese (Simplified)" -->
+<!-- Note: English is the fallback for any strings not found in other languages -->
+<resources>
+        <!-- MediaPortal Localised IDs -> Skin Properties -->
+        <string name="#mvCentral.Translation.Track">435</string>
+        <string name="#mvCentral.Translation.Year">436</string>
+        <string name="#mvCentral.Translation.Next">790</string>
+        <string name="#mvCentral.Translation.Runtime">299</string>
+        <string name="#mvCentral.Translation.Minutes">3004</string>	
+	
+        // A
+        <string name="About">关于</string>
+        <string name="AboutText">mvCentral 是 MediaPortal HTPC 程序中的一个音乐视频插件。</string>
+        <string name="Artist">艺术家</string>
+        <string name="Artists">艺术家</string>
+        <string name="Album">专辑</string>
+        <string name="Albums">专辑</string>
+        <string name="AllVideos">所有视频</string>
+        <string name="AddToPlaylist">添加到播放列表</string>
+        <string name="AddAllToPlaylist">添加所有视频到播放列表</string>
+        <string name="AddToPlaylistNext">添加到播放列表的作为下一个项目</string>
+
+        // B
+        <string name="Back">返回</string>
+        <string name="ButtonAutoPlay">自动播放</string>
+
+        // C
+        <string name="Cancel">取消</string>
+        <string name="CannotLoadSkin">不能为 vmCentral 载入\n皮肤文件！</string>
+        <string name="ContinueToNextPartBody">从段落 {0} 继续播放吗？</string>
+        <string name="ContinueToNextPartHeader">从下一段落继续播放吗？</string>
+        <string name="ContextMenu">ContextMenu</string>
+        <string name="ConfigGenre">配置流派</string>
+
+        // D
+        <string name="Date">日期</string>
+        <string name="DateAdded">添加的日期</string>      
+        <string name="DBInfo">Watched 历史状态和数据库信息</string>
+
+        // E
+        <string name="Error">错误</string>
+        
+        // F
+        <string name="FailedMountingImage">对不起，不能载入 DVD 镜像文件</string>
+        <string name="FavouriteVideos">收藏夹视频</string>
+        <string name="Genre">流派</string>
+
+        // G
+        <string name="G-test">Test for G</string>
+
+        // H
+        <string name="HighestRated">最高星级</string>
+        <string name="History">历史</string>
+
+        // I
+        <string name="Initializing">初始化</string>
+        <string name="Info">信息</string>
+
+        // L
+        <string name="LatestVideos">最近添加的视频</string>
+        <string name="LeastPlayed">最少播放的视频</string>
+        <string name="LeastPlayedArtists">最少播放的艺术家</string>
+        <string name="LeastPlayedVideos">最少播放的视频</string>
+            
+
+        // M
+        <string name="MediaIsMissing">你已选择的音乐视频的媒体信息丢失！\n非常对不起一定是某些方面出现错误......</string>
+        <string name="MediaNotAvailableBody">你已选择的音乐视频的媒体信息\n目前不可用。请插入或连接媒体\n标签： {0}</string>
+        <string name="MediaNotAvailableHeader">媒体信息不可用</string>
+        <string name="MissingExternalPlayerExe">HD 播放的可执行路径丢失。\n请更正可执行路径。</string>
+        <string name="MostPlayedArtist">最多播放的艺术家</string>
+        <string name="MostPlayedVideo">最多播放的视频</string>
+        <string name="MostPlayedArtists">最多播放的艺术家</string>
+        <string name="MostPlayedVideos">最多播放的视频</string>
+
+
+
+        // N
+        <string name="NoPlaylistsFound">没有找到播放列表于：</string>
+        <string name="NoArtistBio">没有艺术家 {0} 可用的传记</string>
+        <string name="NoTrackInfo">没有可用的音轨说明</string>
+
+        // O
+        <string name="OK">确定</string>
+
+        // P
+        <string name="PlaybackFailed">不能播放是因为 '{0}'\n扩展名没有列表于你的 mediaportal 配置中。\n请添加此扩展名或设置外置播放器\n然后再播放。</string>
+        <string name="PlaybackFailedHeader">播放失败</string>
+        <string name="PlayAllRandom">播放所有（随机）</string>
+        <string name="Playlist">播放列表</string>
+        <string name="PlayByTag">按标签播放</string>
+        <string name="PlayByGenre">按流派播放</string>
+
+        // Q
+
+        // R
+        <string name="RandomHD">随机 (HD)</string>
+        <string name="Retry">重新获取</string>
+        <string name="ResumeFrom">恢复播放从：</string>
+        <string name="ResumeFromLast">从上次断点时间恢复音乐视频播放吗？</string>
+        <string name="RefreshArtwork">从在线源更新 Artwork</string>
+        
+        // S
+        <string name="SmartPlaylistOptions">智能播放列表选项</string>
+        <string name="SmartPlaylistTag">为播放列表选择标签</string>
+        <string name="StatsAndInfo">状态和信息</string>
+
+        // T
+        <string name="TotalRuntime">总计播放时间</string>
+        <string name="TopTenVideos">Top Ten 视频</string>
+        <string name="Tracks">音轨</string>
+
+        // U
+
+        // V
+        <string name="VirtualDriveHeader">虚拟光驱没有准备好</string>
+        <string name="VirtualDriveMessage">虚拟光驱没有即时准备好。\n请重试一次或取消播放。</string>
+        <string name="Video">视频</string>
+        <string name="Videos">视频</string>
+        <string name="VideoTitle">视频标题</string>
+        <string name="ViewAs">视图为</string>
+        <string name="VideoCount">数据库中有 {0} 个视频属于 {1} 个艺术家</string>
+
+        // W
+        
+        
+        // User messages
+        //             |23456789|23456789|23456789|23456789|23456789|23456
+        <string name="NoGenreHeader">没有流派已配置</string>
+        <string name="NoGenreLine1">选择用于流派的标签</string>
+        <string name="NoGenreLine2">菜单上的“配置流派”选项</string>
+        <string name="NoGenreLine3">艺术家视图将立即被选择</string>
+
+</resources>

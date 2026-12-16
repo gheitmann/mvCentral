@@ -1,0 +1,150 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<!-- mvCentral translation file -->
+<!-- English (US) -->
+<!-- Note: English is the fallback for any strings not found in other languages -->
+<resources>
+        <!-- MediaPortal Localised IDs -> Skin Properties -->
+        <string name="#mvCentral.Translation.Track">435</string>
+        <string name="#mvCentral.Translation.Year">436</string>
+        <string name="#mvCentral.Translation.Next">790</string>
+        <string name="#mvCentral.Translation.Runtime">299</string>
+        <string name="#mvCentral.Translation.Minutes">3004</string>	
+        <string name="#mvCentral.Translation.Search">137</string>	
+	
+        // A
+        <string name="About">About</string>
+        <string name="AboutText">mvCentral is a Music Videos plug-in for the MediaPortal HTPC application.</string>
+        <string name="Artist">Artist</string>
+        <string name="Artists">Artists</string>
+        <string name="Album">Album</string>
+        <string name="Albums">Albums</string>
+        <string name="AllVideos">All Videos</string>
+        <string name="AddToPlaylist">Add To Playlist</string>
+        <string name="AddAllToPlaylist">Add All To Playlist</string>
+        <string name="AddToPlaylistNext">Add To Playlist as Next Item</string>
+
+        // B
+        <string name="Back">Back</string>
+        <string name="ButtonAutoPlay">Auto Play</string>
+        <string name="Born">Born</string>
+
+        // C
+        <string name="Cancel">Cancel</string>
+        <string name="CannotLoadSkin">Could not load the skin\nfile for mvCentral!</string>
+        <string name="ContinueToNextPartBody">Do you wish to continue with part {0}?</string>
+        <string name="ContinueToNextPartHeader">Continue to next part?</string>
+        <string name="ContextMenu">Context Menu</string>
+        <string name="ConfigGenre">Configure Genres</string>
+        <string name="Composers">Composer(s)</string>
+        <string name="Complete">Complete</string>
+
+        // D
+        <string name="Date">Date</string>
+        <string name="DateAdded">Date Added</string>      
+        <string name="DBInfo">Watched History Statistics and Database Info</string>
+
+        // E
+        <string name="Error">Error</string>
+        
+        // F
+        <string name="FailedMountingImage">Sorry, failed mounting DVD Image</string>
+        <string name="FavouriteVideos">Favourite Videos</string>
+        <string name="Formed">Formed</string>
+        <string name="Field">Field</string>
+
+        // G
+        <string name="Genre">Genre</string>
+
+        // H
+        <string name="HighestRated">Highest Rated</string>
+        <string name="History">History</string>
+
+        // I
+        <string name="Initializing">Initializing</string>
+        <string name="Info">Info</string>
+        <string name="Inactive">Inactive...</string>
+
+        // L
+        <string name="LatestVideos">Latest Videos</string>
+        <string name="LeastPlayed">Least Played</string>
+        <string name="LeastPlayedArtists">Least Played Artists</string>
+        <string name="LeastPlayedVideos">Least Played Videos</string>
+            
+
+        // M
+        <string name="MediaIsMissing">The media for the Music video you have selected is missing!\nVery sorry but something has gone wrong...</string>
+        <string name="MediaNotAvailableBody">The media for the Music video you have selected is not\ncurrently available. Please insert or connect media\nlabeled: {0}</string>
+        <string name="MediaNotAvailableHeader">Media Not Available</string>
+        <string name="MissingExternalPlayerExe">The executable for HD playback is missing.\nPlease correct the path to the executable.</string>
+        <string name="MostPlayedArtist">Most Played Artist</string>
+        <string name="MostPlayedVideo">Most Played Video</string>
+        <string name="MostPlayedArtists">Most Played Artists</string>
+        <string name="MostPlayedVideos">Most Played Videos</string>
+        <string name="ModeMatch">Mode: Match</string>
+        <string name="ModeFilter">Mode: Filter</string>
+
+
+
+        // N
+        <string name="NoPlaylistsFound">No Playlists found in:</string>
+        <string name="NoArtistBio">No Biography Available for Artist {0}</string>
+        <string name="NoTrackInfo">No Track Information Available</string>
+        <string name="NoComposerInfo">No Composer Info</string>
+        <string name="NoAlbumInfo">No Album Information Available</string>
+
+        // O
+        <string name="OK">OK</string>
+
+        // P
+        <string name="PlaybackFailed">Playback is not possible because the '{0}'\nextension is not listed in your mediaportal configuration.\nPlease add this extension or setup an external player\nand try again.</string>
+        <string name="PlaybackFailedHeader">Playback Failed</string>
+        <string name="PlayAllRandom">Play All (Random)</string>
+        <string name="Playlist">Playlist</string>
+        <string name="PlayByTag">Play by Tag</string>
+        <string name="PlayByGenre">Play by Genre</string>
+        <string name="PlayByComposer">Play By Composer</string>
+
+        // Q
+
+        // R
+        <string name="RandomHD">Random (HD)</string>
+        <string name="Retry">Retry</string>
+        <string name="ResumeFrom">Resume from:</string>
+        <string name="ResumeFromLast">Resume Music Video from last time?</string>
+        <string name="RefreshArtwork">Refresh Artwork from Online Sources</string>
+        
+        // S
+        <string name="SmartPlaylistOptions">Smart Playlist Options</string>
+        <string name="SmartPlaylistTag">Select Tag for Playlist</string>
+        <string name="StatsAndInfo">Stats and Info</string>
+        <string name="SelFilter">Select Filter Field...</string>
+        <string name="SelArtists">Selected Artists</string>
+        <string name="SelVideos">Selected Videos</string>
+
+        // T
+        <string name="TotalRuntime">Total Runtime</string>
+        <string name="TopTenVideos">Top Ten Videos</string>
+        <string name="Tracks">Tracks</string>
+
+        // U
+
+        // V
+        <string name="VirtualDriveHeader">Virtual drive not ready</string>
+        <string name="VirtualDriveMessage">The virtual drive wasn't ready in time.\nPlease try again or cancel playback.</string>
+        <string name="Video">Video</string>
+        <string name="Videos">Videos</string>
+        <string name="VideoTitle">Video Title</string>
+        <string name="ViewAs">View As</string>
+        <string name="VideoCount">Database has {0} Videos across {1} Artists</string>
+
+        // W
+        
+        
+        // User messages
+        //             |23456789|23456789|23456789|23456789|23456789|23456
+        <string name="NoGenreHeader">No Genres configured</string>
+        <string name="NoGenreLine1">Select tags to be use as Genres from</string>
+        <string name="NoGenreLine2">'Configure Genres' option on the menu</string>
+        <string name="NoGenreLine3">Artist view will now be selected</string>
+
+</resources>
