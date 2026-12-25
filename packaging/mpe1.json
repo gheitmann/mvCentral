@@ -1,0 +1,57 @@
+{
+  "name": "mvCentral",
+  "id": "1f288e48-6f5b-481c-a1b4-605393c913db",
+  "version": [
+    1,
+    1,
+    0,
+    0
+  ],
+  "author": "ajs/Trevor/Gup",
+  "homepage": "https://github.com/andrewjswan/mvcentral",
+  "forum_page": "https://forum.team-mediaportal.com/forums/mvcentral-music-videos-plugin.573/",
+  "description": "mvCentral is a plugin to catalog and play local Music Videos.\n\n \n\nLast.FM, Discogs, Allmusic.com and Fanart.tv are used to provide metadata.\n\n\n\nThe plugin will also scrobble playing videos to Last.FM and update your Library if required.\n\n",
+  "release_date": "2026-12-25T00:00:00",
+  "files": [
+    {
+      "local": "packaging/payload/{8213e179-59a7-4368-a362-690d1da1e9f0}-mvCentral.dll",
+      "dest": "%Base%\\plugins\\Windows\\mvCentral.dll",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/{58e9cbe5-87c8-4939-a53b-75e42a96131b}-mvCentral.dll.config",
+      "dest": "%Base%\\plugins\\Windows\\mvCentral.dll.config",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/{f5d7ba3f-f5f6-45e1-8678-c6afa6f11007}-Cornerstone.dll",
+      "dest": "%Base%\\plugins\\Windows\\Cornerstone.dll",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/{98da0f60-2571-4b02-ab18-72d85b3078d6}-Cornerstone.MP.dll",
+      "dest": "%Base%\\plugins\\Windows\\Cornerstone.MP.dll",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/{f2cc0e3b-5c5d-45ab-bf9a-5a9973e4dc9a}-de.xml",
+      "dest": "%Language%\\mvCentral\\de.xml",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/{c18595aa-6b21-4863-963a-006a3e64dceb}-en-US.xml",
+      "dest": "%Language%\\mvCentral\\en-US.xml",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/{eb9cc28f-2442-4e64-88b3-42fcf2bfbb6b}-pl.xml",
+      "dest": "%Language%\\mvCentral\\pl.xml",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/{a73f74c8-a6e0-47dd-8101-3cdc151280a5}-zh-CN.xml",
+      "dest": "%Language%\\mvCentral\\zh-CN.xml",
+      "update": "OverwriteIfOlder"
+    }
+  ]
+}

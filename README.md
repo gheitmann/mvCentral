@@ -1,16 +1,20 @@
 # mvCentral
 
-Music video catalog and player plugin for MediaPortal 1.39, based on the maintained fork `andrewjswan/mvcentral`. Titan skin files are included.
+Music video catalog and player plugin for MediaPortal 1.39, based on the maintained fork `andrewjswan/mvcentral`.
 
 ## Package
 
-`dist/mvCentral-1.0.8.999.mpe1` (2,668,039 bytes, 62 package files) installs:
+`dist/mvCentral-1.1.0.0.mpe1` (546,313 bytes, 8 package files) installs:
 
 - `mvCentral.dll` and `mvCentral.dll.config` plus Cornerstone dependencies to `plugins\Windows`
 - language files to `Language\mvCentral`
-- Default, DefaultWide, Mustayaluca, StreamedMP, Titan and TitanPlayStart skin files to `Skin\...`
 
 Install from MediaPortal Configuration via *Extensions -> File -> Install package*.
+
+## Skins
+
+The package ships only the plugin payload and no `%Skin%` files. The maintained
+MediaPortal 1.39 skins carry this plugin's layouts and media.
 
 ## Status
 
@@ -22,6 +26,7 @@ Install from MediaPortal Configuration via *Extensions -> File -> Install packag
 - Package omits `NLog.dll` because the 1.39 installation already ships NLog 1.0.0.505; `mvCentral.dll.config` is mapped as the config file (the upstream xmp2 mapped the DLL to that destination).
 - x86 client smoke was not completed: the existing x86 test client aborts in MovingPictures due a missing Lucene.Net dependency, unrelated to mvCentral.
 - Not tested: scanning/indexing a populated music video collection and playback.
+- 1.1.0.0: the package no longer ships skin files; the maintained MediaPortal 1.39 skin packages own the mvCentral layouts and media.
 
 ## Building
 

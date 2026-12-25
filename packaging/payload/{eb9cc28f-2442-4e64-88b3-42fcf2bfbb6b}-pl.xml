@@ -1,0 +1,102 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<!-- mvCentral translation file -->
+<!-- Polish (PL) -->
+<!-- Note: English is the fallback for any strings not found in other languages -->
+<resources>
+        <!-- MediaPortal Localised IDs -> Skin Properties -->
+        <string name="#mvCentral.Translation.Track">435</string>
+        <string name="#mvCentral.Translation.Year">436</string>
+        <string name="#mvCentral.Translation.Next">790</string>
+        <string name="#mvCentral.Translation.Runtime">299</string>
+        <string name="#mvCentral.Translation.Minutes">3004</string>	
+	
+        // A
+        <string name="About">Informacje</string>
+        <string name="AboutText">mvCentral to wtyczka do wideoklipów dla MediaPortal, aplikacji HTPC.</string>
+        <string name="Artist">Artysta</string>
+        <string name="Artists">Artyści</string>
+        <string name="AddToPlaylist">Dodaj do listy odtwarzania</string>
+        <string name="AddAllToPlaylist">Dodaj wszystko do listy odtwarzania</string>
+        <string name="AddToPlaylistNext">Dodaj do listy odtwrzania jako następny element</string>
+
+        // B
+        <string name="Back">Wstecz</string>
+        <string name="ButtonAutoPlay">Autoodtwarzanie</string>
+
+        // C
+        <string name="Cancel">Anuluj</string>
+        <string name="CannotLoadSkin">Nie można załadować pliku\nskórki dla mvCentral!</string>
+        <string name="ContinueToNextPartBody">Czy chcesz kontynuować z częścią {0}?</string>
+        <string name="ContinueToNextPartHeader">Kontynuować do następnej części?</string>
+        <string name="ContextMenu">Menu podręczne</string>
+
+        // D
+        <string name="Date">Data</string>
+
+        // E
+        <string name="Error">Błąd</string>
+        
+        // F
+        <string name="FailedMountingImage">Nie udało się zamontować obrazu DVD</string>
+        <string name="FavouriteVideos">Ulubione wideo</string>
+
+        // G
+
+        // H
+        <string name="HighestRated">Najwyżej oceniane</string>
+
+        // I
+        <string name="Initializing">Inicjalizacja</string>
+        <string name="Info">Info</string>
+
+        // L
+        <string name="LatestVideos">Najnowsze wideo</string>
+        <string name="LeastPlayed">Ostatnio odtwarzane</string>
+
+        // M
+        <string name="MediaIsMissing">Brak wybranego nośnika!\nCoś poszło nie tak...</string>
+        <string name="MediaNotAvailableBody">Wybrany nośnik jest aktualnie Niedostępny.\nProszę włożyć lub podłączyć nośnik oznaczony jako: {0}</string>
+		<string name="MediaNotAvailableHeader">Nośnik niedostępny</string>
+        <string name="MissingExternalPlayerExe">The executable for HD playback is missing.\nPlease correct the path to the executable.</string>
+
+        // N
+        <string name="NoPlaylistsFound">Nie odnaleziono listy odtwarzania w:</string>
+        <string name="NoArtistBio">Brak biografii dla artysty {0}</string>
+        <string name="NoTrackInfo">Brak opisu utworu</string>
+
+        // O
+        <string name="OK">OK</string>
+
+        // P
+        <string name="PlaybackFailed">Odtwarzanie nie jest możliwe ponieważ\n rozszerzenie '{0}' nie znajduje się na liście odtwarzanych w\nkonfiguracji MediaPortal. Proszę dodać rozszerzenie lub\nustawić zewnętrzny odtwrzacz i spróbować ponownie.</string>
+		<string name="PlaybackFailedHeader">Odtwarzanie nie powiodło się</string>
+        <string name="PlayAllRandom">Odtwórz wszystko (Losowo)</string>
+        <string name="Playlist">Lista odtwarzania</string>
+        <string name="PlayByTag">Odtwarzaj po Tagu</string>
+
+
+        // Q
+
+        // R
+        <string name="RandomHD">Losowo (HD)</string>
+        <string name="Retry">Powtórz</string>
+        <string name="ResumeFrom">Wznów od:</string>
+        <string name="ResumeFromLast">Wznowić wideoklip od ostatniego momentu?</string>
+        
+        // S
+        <string name="SmartPlaylistOptions">Opcje inteligentnej listy odtwarzania</string>
+        <string name="SmartPlaylistTag">Wybierz Tag dla listy odtwarzania</string>
+        <string name="StatsAndInfo">Statystyki i informacje</string>
+
+        // T
+
+
+        // U
+
+        // V
+        <string name="VirtualDriveHeader">Wirtualny dysk nie jest gotowy</string>
+        <string name="VirtualDriveMessage">Wirtualny dysk nie był gotowy na czas.\nProszę spróbuj ponownie lub anuluj odtwarzanie</string>
+        <string name="Videos">Wideo</string>
+
+        // W
+</resources>
