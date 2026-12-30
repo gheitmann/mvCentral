@@ -13,7 +13,7 @@ if "%programfiles(x86)%XXX"=="XXX" goto 32BIT
 IF NOT EXIST "%PROGS%\Team MediaPortal\MediaPortal\" SET PROGS=C:
 
 :: Get version from DLL
-FOR /F "tokens=*" %%i IN ('Tools\sigcheck.exe /accepteula /nobanner /n "..\mvCentral\bin\Release\mvCentral.dll"') DO (SET version=%%i)
+FOR /F "tokens=*" %%i IN ('..\MPE\Tools\sigcheck.exe /accepteula /nobanner /n "..\mvCentral\bin\Release\mvCentral.dll"') DO (SET version=%%i)
 
 :: Temp xmp2 file
 copy ..\MPEI\mvCentral.xmp2 ..\MPEI\mvCentralTemp.xmp2
