@@ -19,6 +19,8 @@ FOR /F "tokens=*" %%i IN ('..\MPE\Tools\sigcheck.exe /accepteula /nobanner /n ".
 copy /Y ..\MPEI\mvCentral.xmp2 ..\MPEI\mvCentralTemp.xmp2
 
 :: Build MPE1
+IF EXIST "..\MPEI\mvCentral_update.xml" DEL /Q "..\MPEI\mvCentral_update.xml"
+IF EXIST "..\MPEI\mvCentral-*.mpe1" DEL /Q "..\MPEI\mvCentral-*.mpe1"
 "%PROGS%\Team MediaPortal\MediaPortal\MPEMaker.exe" ..\MPEI\mvCentralTemp.xmp2 /B /V=%version% /UpdateXML
 
 :: Stage outputs for artifact upload
