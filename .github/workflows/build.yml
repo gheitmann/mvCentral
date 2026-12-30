@@ -115,8 +115,8 @@ jobs:
 
       - name: Clear Build folder
         run: |
-          del /F /Q *.*
-        working-directory: ${{ github.workspace }}\MPEI\Release
+          if exist "MPEI\Release" del /F /Q "MPEI\Release\*.*"
+        working-directory: ${{ github.workspace }}
         shell: cmd
 
       - name: Get MPE1 Version
