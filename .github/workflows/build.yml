@@ -122,7 +122,7 @@ jobs:
       - name: Get MPE1 Version
         id: version
         run: |
-          FOR /F "tokens=*" %%i IN ('..\Tools\Tools\sigcheck.exe -accepteula -nobanner -n "..\mvCentral\bin\Release\mvCentral.dll"') DO (ECHO version=%%i >> %GITHUB_OUTPUT%)
+          FOR /F "tokens=*" %%i IN ('..\MPE\Tools\sigcheck.exe -accepteula -nobanner -n "..\mvCentral\bin\Release\mvCentral.dll"') DO (ECHO version=%%i >> %GITHUB_OUTPUT%)
         working-directory: ${{ github.workspace }}\scripts
         shell: cmd
 
