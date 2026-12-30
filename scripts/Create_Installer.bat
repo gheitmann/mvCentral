@@ -1,32 +1,8 @@
 @echo off
-cls
-Title Creating MediaPortal mvCentral Installer
-
-if "%programfiles(x86)%XXX"=="XXX" goto 32BIT
-    :: 64-bit
-    set PROGS=%programfiles(x86)%
-    goto CONT
-:32BIT
-    set PROGS=%ProgramFiles%
-:CONT
-
-IF NOT EXIST "%PROGS%\Team MediaPortal\MediaPortal\" SET PROGS=C:
-
-:: Get version from DLL
-FOR /F "tokens=*" %%i IN ('..\MPE\Tools\sigcheck.exe /accepteula /nobanner /n "..\mvCentral\bin\Release\mvCentral.dll"') DO (SET version=%%i)
-
-:: Temp xmp2 file
-copy /Y ..\MPEI\mvCentral.xmp2 ..\MPEI\mvCentralTemp.xmp2
-
-:: Build MPE1
-IF EXIST "..\MPEI\mvCentral_update.xml" DEL /Q "..\MPEI\mvCentral_update.xml"
-IF EXIST "..\MPEI\mvCentral-*.mpe1" DEL /Q "..\MPEI\mvCentral-*.mpe1"
-"%PROGS%\Team MediaPortal\MediaPortal\MPEMaker.exe" ..\MPEI\mvCentralTemp.xmp2 /B /V=%version% /UpdateXML
-
-:: Stage outputs for artifact upload
-IF NOT EXIST ..\MPEI\Release MD ..\MPEI\Release
-MOVE /Y "..\MPEI\mvCentral-*.mpe1" ..\MPEI\Release\ >NUL
-IF EXIST "..\MPEI\mvCentral_update.xml" COPY /Y "..\MPEI\mvCentral_update.xml" ..\MPEI\Release\mvCentral.xml >NUL
-
-:: Cleanup
-del /Q ..\MPEI\mvCentralTemp.xmp2
+setlocal
+set "ROOT=%~dp0.."
+if not exist "%ROOT%\MPEI\Release" mkdir "%ROOT%\MPEI\Release"
+python "%ROOT%\build-tools\build_mpe1.py" --config "%ROOT%\packaging\mpe1.json" --output "%ROOT%\MPEI\Release\mvCentral.mpe1"
+if errorlevel 1 exit /b 1
+python -c "import zipfile,sys; z=zipfile.ZipFile(sys.argv[1]); open(sys.argv[2],'wb').write(z.read('MediaPortalExtension.xml'))" "%ROOT%\MPEI\Release\mvCentral.mpe1" "%ROOT%\MPEI\Release\mvCentral.xml"
+exit /b 0
