@@ -16,10 +16,15 @@ IF NOT EXIST "%PROGS%\Team MediaPortal\MediaPortal\" SET PROGS=C:
 FOR /F "tokens=*" %%i IN ('..\MPE\Tools\sigcheck.exe /accepteula /nobanner /n "..\mvCentral\bin\Release\mvCentral.dll"') DO (SET version=%%i)
 
 :: Temp xmp2 file
-copy ..\MPEI\mvCentral.xmp2 ..\MPEI\mvCentralTemp.xmp2
+copy /Y ..\MPEI\mvCentral.xmp2 ..\MPEI\mvCentralTemp.xmp2
 
 :: Build MPE1
 "%PROGS%\Team MediaPortal\MediaPortal\MPEMaker.exe" ..\MPEI\mvCentralTemp.xmp2 /B /V=%version% /UpdateXML
 
+:: Stage outputs for artifact upload
+IF NOT EXIST ..\MPEI\Release MD ..\MPEI\Release
+MOVE /Y "..\MPEI\mvCentral-*.mpe1" ..\MPEI\Release\ >NUL
+IF EXIST "..\MPEI\mvCentral_update.xml" COPY /Y "..\MPEI\mvCentral_update.xml" ..\MPEI\Release\mvCentral.xml >NUL
+
 :: Cleanup
-del ..\MPEI\mvCentralTemp.xmp2
+del /Q ..\MPEI\mvCentralTemp.xmp2
