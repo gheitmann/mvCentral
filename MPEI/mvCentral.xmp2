@@ -40,7 +40,7 @@ Click Next to continue or Cancel to exit Setup.</Value>
               <Description />
             </SectionParam>
             <SectionParam Name="Left part image">
-              <Value>DVDArt_Plugin.png</Value>
+              <Value />
               <ValueType>File</ValueType>
               <Description />
             </SectionParam>
@@ -62,7 +62,7 @@ Click Next to continue or Cancel to exit Setup.</Value>
         <Params>
           <Items>
             <SectionParam Name="Header Title">
-              <Value>Install/update the DVDArt plugin</Value>
+              <Value />
               <ValueType>String</ValueType>
               <Description>Header title</Description>
             </SectionParam>
@@ -72,7 +72,7 @@ Click Next to continue or Cancel to exit Setup.</Value>
               <Description>Description of section, shown in under section title</Description>
             </SectionParam>
             <SectionParam Name="Header image">
-              <Value>DVDArt_Plugin_logo.png</Value>
+              <Value />
               <ValueType>File</ValueType>
               <Description>Image in upper right part</Description>
             </SectionParam>
@@ -90,17 +90,17 @@ Click Next to continue or Cancel to exit Setup.</Value>
               <Params>
                 <Items>
                   <SectionParam Name="ShortCut location">
-                    <Value>%Desktop%\DVDArt.lnk</Value>
+                    <Value />
                     <ValueType>Template</ValueType>
                     <Description>Location of shortcut</Description>
                   </SectionParam>
                   <SectionParam Name="ShortCut target">
-                    <Value>%Base%\DVDArt_PluginLauncher.exe</Value>
+                    <Value />
                     <ValueType>Template</ValueType>
                     <Description>Target of short cut</Description>
                   </SectionParam>
                   <SectionParam Name="Description">
-                    <Value>DVDArt launcher</Value>
+                    <Value />
                     <ValueType>String</ValueType>
                     <Description>Description tooltip text </Description>
                   </SectionParam>
@@ -163,7 +163,7 @@ Click Next to continue or Cancel to exit Setup.</Value>
       <Revision>0</Revision>
     </Version>
     <ExtensionDescription>mvCentral plugin port for MediaPortal 1.39.</ExtensionDescription>
-    <VersionDescription>* Worked out the DVDArt issue with busy threads</VersionDescription>
+    <VersionDescription>mvCentral port for MediaPortal 1.39.</VersionDescription>
     <DevelopmentStatus>Stable</DevelopmentStatus>
     <OnlineLocation>https://github.com/gheitmann/mvCentral/releases/download/v[Version]/[Name]-v[Version].mpe1</OnlineLocation>
     <ReleaseDate>2026-12-18T19:00:00</ReleaseDate>
@@ -173,91 +173,7 @@ Click Next to continue or Cancel to exit Setup.</Value>
   </GeneralInfo>
   <UniqueFileList>
     <Items>
-      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
-        <Param1 />
-        <UpdateOption>AlwaysOverwrite</UpdateOption>
-        <LocalFileName>..\DVDArt\DVDArt_Plugin\bin\Release\DVDArt_Plugin.dll</LocalFileName>
-        <ZipFileName>Installer{CopyFile}\{9d3d7efb-e025-422a-8fdd-f24ccf451cfd}-DVDArt_Plugin.dll</ZipFileName>
-        <DestinationFilename>%Plugins%\process\DVDArt_Plugin.dll</DestinationFilename>
-      </FileItem>
-      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
-        <Param1 />
-        <UpdateOption>AlwaysOverwrite</UpdateOption>
-        <LocalFileName>..\DVDArt_PluginLauncher\DVDArt_PluginLauncher\bin\x86\Release\DVDArt_PluginLauncher.exe</LocalFileName>
-        <ZipFileName>Installer{CopyFile}\{9332046b-cf06-4845-a417-2b3d638e1773}-DVDArt_PluginLauncher.exe</ZipFileName>
-        <DestinationFilename>%Base%\DVDArt_PluginLauncher.exe</DestinationFilename>
-      </FileItem>
-      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
-        <Param1 />
-        <UpdateOption>AlwaysOverwrite</UpdateOption>
-        <LocalFileName>..\DVDArt_PluginLauncher\DVDArt_PluginLauncher\bin\x64\Release\DVDArt_PluginLauncher.exe</LocalFileName>
-        <ZipFileName>Installer{CopyFile}\{88e59aa7-5857-4077-97d0-18a182a78d0d}-DVDArt_PluginLauncher.exe</ZipFileName>
-        <DestinationFilename>%Base%\DVDArt_PluginLauncher.exe</DestinationFilename>
-      </FileItem>
-      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
-        <Param1 />
-        <UpdateOption>AlwaysOverwrite</UpdateOption>
-        <LocalFileName>..\DVDArt\DVDArt_Plugin\bin\Release\System.Data.SQLite.dll</LocalFileName>
-        <ZipFileName>Installer{CopyFile}\{1fbd08de-c668-40b0-9f4f-2979ade36654}-System.Data.SQLite.dll</ZipFileName>
-        <DestinationFilename>%Plugins%\process\System.Data.SQLite.dll</DestinationFilename>
-      </FileItem>
-      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
-        <Param1 />
-        <UpdateOption>OverwriteIfOlder</UpdateOption>
-        <LocalFileName>..\DVDArt\DVDArt_Plugin\bin\Release\x86\SQLite.Interop.dll</LocalFileName>
-        <ZipFileName>Installer{CopyFile}\{44695331-cbee-4680-b0c9-ff9c925b56fa}-SQLite.Interop.dll</ZipFileName>
-        <DestinationFilename>%Plugins%\process\SQLite.Interop.dll</DestinationFilename>
-      </FileItem>
-      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
-        <Param1 />
-        <UpdateOption>OverwriteIfOlder</UpdateOption>
-        <LocalFileName>..\DVDArt\DVDArt_Plugin\bin\Release\x64\SQLite.Interop.dll</LocalFileName>
-        <ZipFileName>Installer{CopyFile}\{8ec3d500-6ad3-43a9-8a69-709b110a0ac5}-SQLite.Interop.dll</ZipFileName>
-        <DestinationFilename>%Plugins%\process\SQLite.Interop.dll</DestinationFilename>
-      </FileItem>
-      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
-        <Param1 />
-        <UpdateOption>OverwriteIfOlder</UpdateOption>
-        <LocalFileName>convert.exe</LocalFileName>
-        <ZipFileName>Installer{CopyFile}\{eefb8321-f981-4c12-8d70-4a6410bb231e}-convert.exe</ZipFileName>
-        <DestinationFilename>%Base%\convert.exe</DestinationFilename>
-      </FileItem>
-      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
-        <Param1 />
-        <UpdateOption>OverwriteIfOlder</UpdateOption>
-        <LocalFileName>colors.xml</LocalFileName>
-        <ZipFileName>Installer{CopyFile}\{e2dd90f1-d9c3-488b-812a-f5fbc024e686}-colors.xml</ZipFileName>
-        <DestinationFilename>%Base%\colors.xml</DestinationFilename>
-      </FileItem>
-      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
-        <Param1 />
-        <UpdateOption>OverwriteIfOlder</UpdateOption>
-        <LocalFileName>delegates.xml</LocalFileName>
-        <ZipFileName>Installer{CopyFile}\{fb078052-f1d1-4567-b005-2bcf060ec4d0}-delegates.xml</ZipFileName>
-        <DestinationFilename>%Base%\delegates.xml</DestinationFilename>
-      </FileItem>
-      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
-        <Param1 />
-        <UpdateOption>OverwriteIfOlder</UpdateOption>
-        <LocalFileName>magic.xml</LocalFileName>
-        <ZipFileName>Installer{CopyFile}\{9ba9275a-8198-4f2c-801a-292bb3fe6613}-magic.xml</ZipFileName>
-        <DestinationFilename>%Base%\magic.xml</DestinationFilename>
-      </FileItem>
-      <FileItem InstallType="CopyFile" SystemFile="true" Modified="true" Condition="None">
-        <Param1 />
-        <UpdateOption>OverwriteIfOlder</UpdateOption>
-        <LocalFileName>DVDArt_Plugin.png</LocalFileName>
-        <ZipFileName>Installer{CopyFile}\{fdf5df30-bc54-417a-8627-e11a5f29f105}-DVDArt_Plugin.png</ZipFileName>
-        <DestinationFilename />
-      </FileItem>
-      <FileItem InstallType="CopyFile" SystemFile="true" Modified="true" Condition="None">
-        <Param1 />
-        <UpdateOption>OverwriteIfOlder</UpdateOption>
-        <LocalFileName>DVDArt_Plugin_logo.png</LocalFileName>
-        <ZipFileName>Installer{CopyFile}\{3c1615b1-bad8-4101-9a39-e796b2d8eb51}-DVDArt_Plugin_logo.png</ZipFileName>
-        <DestinationFilename />
-      </FileItem>
-    </Items>
+      </Items>
   </UniqueFileList>
   <ProjectSettings>
     <FolderGroups />
