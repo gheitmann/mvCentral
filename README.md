@@ -1,5 +1,13 @@
 # mvCentral
 
+## Original project
+
+- Original repository: https://github.com/andrewjswan/mvcentral
+- Original author(s): Trevor, Gup, ajs
+- Licence: GPL-3.0 (see LICENSE).
+- This repository is an unofficial MediaPortal 1.39 port maintained by the
+  Mediaportal-Plugin-Team. All credit for the original work remains with its authors.
+
 Music video catalog and player plugin for MediaPortal 1.39, based on the maintained fork `andrewjswan/mvcentral`.
 
 ## Package
